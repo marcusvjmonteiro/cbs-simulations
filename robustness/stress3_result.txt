@@ -1,0 +1,25 @@
+1 x 200, 500 data sets per cell; share answered "contingent" | share finding a risk difference | share finding zeta
+A registered model, f=0                       | truth: risk real |  71.8% |  75.0% |  87.4%
+A registered model, f=.10                     | truth: risk real |  87.6% |  97.8% |  90.2%
+A registered model, f=0                       | truth: no risk   |   3.6% |   6.4% |  85.4%
+A registered model, f=.10                     | truth: no risk   |   3.8% |   7.2% |  88.2%
+B small risk reduction, p-pe=.10              | truth: risk real |  48.0% |  52.6% |  94.0%
+B small risk reduction, p-pe=.20              | truth: risk real |  84.2% |  91.0% |  93.0%
+C record error 5%                             | truth: risk real |  86.8% |  95.6% |  90.0%
+C record error 5%                             | truth: no risk   |   3.6% |   7.6% |  86.8%
+C record error 15%                            | truth: risk real |  76.4% |  87.8% |  86.8%
+C record error 15%                            | truth: no risk   |   2.0% |   6.4% |  80.8%
+D risk vanishes halfway                       | truth: risk real |  76.6% |  79.4% |  96.4%
+E imposed only when threat is low             | truth: risk real |  86.8% |  92.0% |  88.4%
+E imposed only when threat is low             | truth: no risk   |   4.2% |   8.0% |  80.6%
+F zeta=0: risk real, avoidance not learned    | truth: risk real |  12.8% |  99.4% |  41.6%
+F zeta=0, driven by daily context             | truth: risk real |  12.4% |  99.6% |  43.8%
+F zeta=0, driven by practice only             | truth: risk real |  80.8% |  98.6% |  85.4%
+F2 zeta=0, weaker practice                    | truth: risk real |  43.0% |  99.2% |  56.8%
+F2 zeta=0, practice, no risk                  | truth: no risk   |   2.0% |   3.4% |  85.2%
+G no decay                                    | truth: risk real |  83.0% |  95.4% |  87.2%
+G threat never updates                        | truth: risk real |  83.8% |  96.8% |  86.8%
+G threat never updates                        | truth: no risk   |   2.8% |   6.2% |  87.0%
+G avoidance fully effective, pe=0             | truth: risk real |  85.0% | 100.0% |  85.4%
+H strong daily context added                  | truth: risk real |  92.8% |  99.4% |  94.0%
+H strong daily context added                  | truth: no risk   |   1.4% |   5.2% |  85.0%

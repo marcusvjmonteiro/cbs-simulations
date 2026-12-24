@@ -1,0 +1,7 @@
+largest absolute difference between the two implementations
+  Article 4 network                4.83e-13
+  Article 4 rule                   5.68e-14
+  Article 5 Study B                4.26e-13
+  Article 5 Study A interference   2.75e-14
+  Article 5 Study A adaptation     2.22e-16
+  Article 6                        9.88e-10

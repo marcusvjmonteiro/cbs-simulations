@@ -1,0 +1,7 @@
+share of records in which the consequence term is credited over practice alone (BIC)
+ 1 person(s) x 200 | truth: consequence   | 13.0%
+ 1 person(s) x 200 | truth: practice      | 1.0%
+ 1 person(s) x 200 | truth: both          | 5.5%
+20 person(s) x 200 | truth: consequence   | 76.5%
+20 person(s) x 200 | truth: practice      | 0.5%
+20 person(s) x 200 | truth: both          | 45.0%

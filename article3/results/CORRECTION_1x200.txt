@@ -1,0 +1,12 @@
+truth f | registered correct | corrected correct [95% Wilson] | records with avoidance on every free occasion
+contingent 0.0 | 0.7493 | 0.7470 [0.7410, 0.7530] | 0.0701
+residual   0.0 | 0.9641 | 0.9645 [0.9618, 0.9670] | 0.0736
+contingent 0.05 | 0.9284 | 0.8759 [0.8713, 0.8804] | 0.0528
+residual   0.05 | 0.9720 | 0.9732 [0.9709, 0.9754] | 0.0191
+contingent 0.1 | 0.9404 | 0.8929 [0.8885, 0.8971] | 0.0432
+residual   0.1 | 0.9749 | 0.9757 [0.9735, 0.9777] | 0.0060
+contingent 0.2 | 0.9319 | 0.8942 [0.8898, 0.8983] | 0.0337
+residual   0.2 | 0.9746 | 0.9748 [0.9725, 0.9769] | 0.0007
+contingent 0.3 | 0.9095 | 0.8774 [0.8728, 0.8819] | 0.0296
+residual   0.3 | 0.9788 | 0.9788 [0.9767, 0.9807] | 0.0000
+registered rules applied to the corrected answers: H1 met | H2 difference 0.1459, lower limit 0.1385 met

@@ -1,0 +1,20 @@
+perigo 1, presente discrimina 1
+N 50000 | colunas: I cai, S sobe, adaptacao sobe, adaptacao PIORA mais de .01 (%); mudanca media da adaptacao
+desfusao      100.0   40.0    0.0   87.4 -0.039
+aceitacao     100.0   40.6    0.0   95.5 -0.041
+presente        7.8  100.0  100.0    0.0 +0.058
+eu-contexto   100.0   39.6    0.0   80.1 -0.030
+valores        99.0   99.5    4.1   89.6 -0.060
+compromisso    72.1   78.2   11.5   35.2 -0.012
+OS SEIS       100.0  100.0    0.6   99.0 -0.164
+os seis: I cai E S sobe 100.0 %
+perigo 1, presente discrimina 0
+N 50000 | colunas: I cai, S sobe, adaptacao sobe, adaptacao PIORA mais de .01 (%); mudanca media da adaptacao
+desfusao      100.0   37.4    0.0   87.7 -0.039
+aceitacao     100.0   37.9    0.0   95.6 -0.041
+presente       64.9  100.0  100.0    0.0 +0.040
+eu-contexto   100.0   37.5    0.0   80.4 -0.030
+valores        99.1   99.5    3.8   89.9 -0.061
+compromisso    72.2   79.5   11.2   35.3 -0.012
+OS SEIS       100.0  100.0    0.2   99.7 -0.166
+os seis: I cai E S sobe 100.0 %

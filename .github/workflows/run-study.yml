@@ -1,0 +1,49 @@
+name: Run a registered study
+# Starts only by hand (Actions tab > Run workflow). Nothing runs on push.
+on:
+  workflow_dispatch:
+    inputs:
+      article: {description: 'Article', type: choice, options: ['4', '5', '6', '3'], required: true}
+      mode: {description: 'test = a few data sets with test seeds; confirmatory = the registered study', type: choice, options: [test, confirmatory], default: test}
+      confirm: {description: 'For confirmatory, type RUN', type: string, default: ''}
+permissions: {contents: read}
+concurrency: {group: 'study-${{ inputs.article }}', cancel-in-progress: false}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {matrix: '${{ steps.p.outputs.matrix }}'}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Require the word RUN
+        if: inputs.mode == 'confirmatory' && inputs.confirm != 'RUN'
+        run: echo "Type RUN in the confirm field" && exit 1
+      - id: p
+        run: echo "matrix=$(python3 scripts/plan.py ${{ inputs.article }} ${{ inputs.mode }})" >> "$GITHUB_OUTPUT"
+  run:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy: {fail-fast: false, matrix: '${{ fromJson(needs.plan.outputs.matrix) }}'}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.13'}
+      - run: pip install -r requirements.txt
+      - run: grep -m1 'model name' /proc/cpuinfo; nproc; gcc --version | head -1
+      - run: python scripts/run_job.py ${{ inputs.article }} ${{ matrix.study }} ${{ matrix.start }} ${{ matrix.n }} out
+      - uses: actions/upload-artifact@v7
+        with: {name: 'part-${{ matrix.study }}-${{ matrix.start }}', path: out, retention-days: 30}
+  decide:
+    needs: run
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.13'}
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v8
+        with: {pattern: 'part-*', path: parts}
+      - run: python scripts/decide.py ${{ inputs.article }} ${{ inputs.mode }} parts result
+      - run: cat result/DECISION.txt >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with: {name: 'result-article${{ inputs.article }}-${{ inputs.mode }}', path: result, retention-days: 90}

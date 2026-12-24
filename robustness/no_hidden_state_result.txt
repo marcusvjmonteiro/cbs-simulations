@@ -1,0 +1,5 @@
+largest difference in the probability of the act: with weights vs. written only from recorded history
+  Article 3 avoidance     8.9e-16
+  Article 4 network       1.2e-15
+  Article 5 Study A       6.7e-16
+  Article 6 perspective   1.3e-15
