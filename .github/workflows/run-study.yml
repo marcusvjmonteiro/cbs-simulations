@@ -7,6 +7,7 @@ on:
       mode: {description: 'test = a few data sets with test seeds; confirmatory = the registered study', type: choice, options: [test, confirmatory], default: test}
       confirm: {description: 'For confirmatory, type RUN', type: string, default: ''}
 permissions: {contents: read}
+env: {OPENBLAS_NUM_THREADS: '1', OMP_NUM_THREADS: '1'}   # one process per core is already used
 concurrency: {group: 'study-${{ inputs.article }}', cancel-in-progress: false}
 jobs:
   plan:

@@ -19,6 +19,6 @@ Code and results of four registered simulation studies. Simulated data only; no 
 On GitHub: Actions > Run a registered study > choose the article and `test`; then `confirmatory`, typing RUN. Nothing starts on push.
 
 On one machine (Linux, gcc, Python 3.13): `pip install -r requirements.txt`, then
-`python scripts/plan.py 4 confirmatory` lists the jobs, `python scripts/run_job.py 4 rede_60x200 1000000 1000 out` runs one, and `python scripts/decide.py 4 confirmatory out result` decides after all are done.
+`python scripts/plan.py 4 confirmatory` lists the jobs, `python scripts/run_job.py 4 rede_60x200 1000000 200 out` runs one, and `python scripts/decide.py 4 confirmatory out result` decides after all are done.
 
 License: CC-By 4.0. Author: Marcus Vinicius Jordão Monteiro (CESUPA). An AI assistant (Claude, Anthropic) helped build, test and audit the code; the author is responsible for the content.

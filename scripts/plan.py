@@ -3,10 +3,10 @@ import json, sys
 # study, script args before the seeds, datasets per generating model, replications per job
 PLAN = {
  3: [('1x200', 'estudo3.py 1 200', 20000, 10000), ('1x100', 'estudo3.py 1 100', 20000, 20000), ('10x100', 'estudo3.py 10 100', 2000, 2000), ('60x50', 'estudo3.py 60 50', 2000, 2000)],
- 4: [('rede_60x200', 'estudo4.py rede 60 200', 10000, 1000), ('regra_60x200', 'estudo4.py regra 60 200', 10000, 1000), ('rede_30x200', 'estudo4.py rede 30 200', 1000, 1000),
-     ('regra_30x200', 'estudo4.py regra 30 200', 1000, 1000), ('rede_60x100', 'estudo4.py rede 60 100', 1000, 1000), ('regra_60x100', 'estudo4.py regra 60 100', 1000, 1000)],
- 5: [('60x200', 'estudo5.py perfil 60 200', 10000, 2000), ('1x200', 'estudo5.py perfil 1 200', 1000, 1000)] + [(f'limite{v}', f'limite.py {v}', 20000, 20000) for v in range(4)],
- 6: [('60x200', 'estudo.py 60 200', 10000, 1000), ('100x100', 'estudo.py 100 100', 10000, 2000), ('60x50', 'estudo.py 60 50', 10000, 5000), ('1x200', 'estudo.py 1 200', 10000, 5000)],
+ 4: [('rede_60x200', 'estudo4.py rede 60 200', 10000, 200), ('regra_60x200', 'estudo4.py regra 60 200', 10000, 200), ('rede_30x200', 'estudo4.py rede 30 200', 1000, 250),
+     ('regra_30x200', 'estudo4.py regra 30 200', 1000, 250), ('rede_60x100', 'estudo4.py rede 60 100', 1000, 250), ('regra_60x100', 'estudo4.py regra 60 100', 1000, 250)],
+ 5: [('60x200', 'estudo5.py perfil 60 200', 10000, 1000), ('1x200', 'estudo5.py perfil 1 200', 1000, 1000)] + [(f'limite{v}', f'limite.py {v}', 20000, 20000) for v in range(4)],
+ 6: [('60x200', 'estudo.py 60 200', 10000, 500), ('100x100', 'estudo.py 100 100', 10000, 500), ('60x50', 'estudo.py 60 50', 10000, 1000), ('1x200', 'estudo.py 1 200', 10000, 2000)],
 }
 MODELS = {3: 10, 5: 7, 6: 9}  # rows per replication; article 4: 8 (rede) or 10 (regra)
 SEED = {'confirmatory': 1_000_000, 'test': 900_000}
