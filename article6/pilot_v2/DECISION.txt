@@ -1,0 +1,45 @@
+Article 6 | pilot | Python 3.13.18 numpy 2.5.3 scipy 1.18.1 | Linux-7.0.0-1018-aws-x86_64-with-glibc2.39
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+===== 60x200 =====
+1800 rows, none missing, none repeated. PRIMARY DESIGN: the H lines below are the registered decision.
+sem empurrao, diminui M0 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M2 0.0200 ate 0.1050 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M1 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M2 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M3 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M5 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M4 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M6 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M5 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M6 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M4 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M7 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M2 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, diminui M8 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M7 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M0 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M1 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M2 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M6 0.0200 ate 0.1050 | perspectiva falsa 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M3 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M0 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M4 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M5 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M6 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M8 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M7 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M2 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem empurrao, aumenta M8 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M7 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M0 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M1 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M2 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M5 0.0200 ate 0.1050 | perspectiva falsa 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M3 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M4 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M6 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M5 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M6 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M8 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M7 n=50 acerto 0.9400 [0.8378, 0.9794] | erro mais comum M0 0.0600 ate 0.1622 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, diminui M8 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M7 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M0 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M1 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M2 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M3 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M0 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M4 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M0 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M5 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M3 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M6 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M7 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M0 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+com empurrao, aumenta M8 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M6 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+H1 cumprida
+H2 NAO cumprida
+H3 NAO cumprida
+

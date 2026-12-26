@@ -1,0 +1,15 @@
+Article 5 | pilot | Python 3.13.18 numpy 2.5.3 scipy 1.18.1 | Linux-7.0.0-1020-azure-x86_64-with-glibc2.39
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+===== 60x200 =====
+1600 rows, none missing, none repeated. PRIMARY DESIGN: the H lines below are the registered decision.
+nada             n=200 acerto 0.9900 [0.9643, 0.9973] | I falso 0.0000 ate 0.0188 | S falso 0.0000 ate 0.0188 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [198   0   0   0   2   0   0   0]
+I                n=200 acerto 1.0000 [0.9812, 1.0000] | S falso 0.0000 ate 0.0188 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0 200   0   0   0   0   0   0]
+S                n=200 acerto 0.9950 [0.9722, 0.9991] | I falso 0.0050 ate 0.0278 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0 199   1   0   0   0   0]
+I+S              n=200 acerto 1.0000 [0.9812, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0 200   0   0   0   0]
+sofrimento       n=200 acerto 0.9950 [0.9722, 0.9991] | I falso 0.0050 ate 0.0278 | S falso 0.0000 ate 0.0188 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0 199   1   0   0]
+I+sofrimento     n=200 acerto 1.0000 [0.9812, 1.0000] | S falso 0.0000 ate 0.0188 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0 200   0   0]
+S+sofrimento     n=200 acerto 1.0000 [0.9812, 1.0000] | I falso 0.0000 ate 0.0188 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0 200   0]
+I+S+sofrimento   n=200 acerto 1.0000 [0.9812, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0 200]
+H5 cumprida | H6 cumprida
+
