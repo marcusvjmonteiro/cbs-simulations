@@ -6,7 +6,7 @@ OSF form: Simulation Studies Preregistration (ADEMP). Each heading below is a fi
 Is psychological flexibility one number or a profile that depends on context? A simulation study with six processes
 
 ## Description
-In Acceptance and Commitment Therapy, psychological flexibility is established through six processes. Here it is an outcome of those processes, not one more variable. Six processes enter a formal model of choice as inputs, and flexibility is measured in the resulting behavior as a profile of two measures: how much difficult private events interfere with a chosen action, and how much that action follows its consequences. The study asks whether the profile predicts adaptation in other contexts better than any single number, whether the value of interference changes sign with context, and whether the two measures can be told apart in choice records. Simulated data only; no participants.
+In Acceptance and Commitment Therapy, psychological flexibility is established through six processes. Here it is an outcome of those processes, not one more variable. Six processes enter a formal model of choice as inputs, and flexibility is measured in the resulting behavior as a profile of two measures: how much difficult private events interfere with a chosen action, and how much that action follows its consequences. The study asks whether the value of interference changes sign with context, how much is lost when the profile is reduced to one fixed weighted sum, and whether simplified forms of the two measures can be told apart in choice records. Simulated data only; no participants.
 
 ## Contributors
 Marcus Vinicius Jordão Monteiro (CESUPA, Belém, Brazil)
@@ -27,10 +27,10 @@ Statistical tasks: Study A, prediction of an outcome across contexts; Study B, m
 
 The profile has two measures. Interference (I) is the drop in the log-odds of the chosen action when the difficult private event is present, at the same history. Sensitivity (S) is how much those log-odds follow whether the action currently works. ρ is the probability that acting fails when the event is present in a period when it would otherwise work. A context is a value of ρ and a share of periods in which acting works (1/4, 2/4 or 3/4).
 
-Study A (confirmatory). I and S are measured in a reference context (ρ = 0, share 2/4) and predict adaptation in 15 contexts. Coefficients are standardized, from a linear regression of adaptation on I and S in each context.
-- H1. The coefficient of S is at least +.05 in all 15 contexts.
+Study A (confirmatory). I and S are measured in a reference context (ρ = 0, share 2/4) and predict adaptation in 15 test contexts. One of the 15 has the settings of the reference, with new random numbers. Coefficients are standardized, from a linear regression of adaptation on I and S in each context.
+- H1 (check of the model). The coefficient of S is at least +.05 in all 15 contexts.
 - H2. The coefficient of I is at most −.05 where the event signals no failure and acting works half of the time or more (ρ = 0, shares 2/4 and 3/4), and at least +.05 where the event signals failure in half of the cases or more (ρ = .5, .75 and 1, all shares).
-- H3. Averaged over the 15 contexts, the profile explains at least .05 more variance (R²) than the best single number, a weighted sum of I and S with the same weights in every context.
+- H3. Averaged over the 15 contexts, the profile explains at least .05 more variance (R²) than the best single number, here a weighted sum of I and S with the same weights in every context. The profile contains this rival as a special case, so the difference cannot be negative; the question is whether it reaches .05.
 - H4. H1, H2 and H3 also hold with wide parameter ranges.
 
 Study B (confirmatory). 60 people × 200 occasions.
@@ -52,7 +52,7 @@ f is the derived function of the event and a its self-evaluative part. The occas
 - after acting, H(c) gains ±e·present·(1 + values) and W gains ±w·commitment, + if it worked and − if not;
 - after moving away with the event present, A gains z·(1 − acceptance), the relief of escape.
 
-Occasions 1 to 50 are not counted. I is the mean of x(0) − x(1). S is the mean of [x(0) + x(1)]/2 over the last 10 occasions of blocks that work, minus the same mean over blocks that do not. Adaptation is the mean probability of the response that fits the occasion: acting if it would work, moving away if not. All three are computed from the model's log-odds, not estimated from sampled choices. The reference context and the 15 others use different random numbers; the 15 share theirs.
+Occasions 1 to 50 are not counted, so the working share of the counted blocks is 3/14, 7/14 and 10/14. I is the mean of x(0) − x(1). S is the mean of [x(0) + x(1)]/2 over the last 10 occasions of blocks that work, minus the same mean over blocks that do not. Adaptation is the mean probability of the response that fits the occasion: acting if it would work, moving away if not. All three are computed from the model's log-odds, not estimated from sampled choices. The reference context and the 15 test contexts use different random numbers; the 15 share theirs.
 
 **Study B.** 60 people. x = b − I·c − β·D + H. After acting, H gains +e if it works and −e if not; each block of 20 occasions works or not at random, with equal chance, for each person. H decays by exp(−δ). D is general distress, standard normal, drawn on each occasion and recorded; the event is present when .75·D + sqrt(1 − .75²)·noise is above zero. S is represented by e.
 
@@ -97,6 +97,7 @@ Study A has no iterative estimation. In Study B, runs that fail to converge stay
 - H4: the three rules above, with the wide ranges.
 - H5: the lower Wilson limit is at or above 80% for all eight models.
 - H6: the upper Wilson limit is at or below 5% for every model listed.
+- H1 to H3 are not independent: if S always helps and I changes sign, some gap in H3 follows.
 - Contexts in Study A not listed in H2 are descriptive for I.
 - Anything else counts as not met. If a hypothesis fails, it is reported as failed. No model, range or threshold will be changed to rescue it.
 
@@ -117,10 +118,12 @@ The code (`flex.py`, `flex.c`, `estudo5.py`, `perfil.c`), the decision script of
 **Already known.** No confirmatory run had been made when this was written.
 - Exploration with 4,000 configurations (seed 810,000) led to H1 to H3. The limits of .05 were set after seeing it.
 - A check of the final code with 5,000 configurations (seed 820,000, main ranges): H1 to H3 met. Coefficient of S from .16 to .84. Coefficient of I −.18 and −.24 in the two favorable contexts, and from .37 to .69 in the nine unfavorable ones. Mean R² .498 for the profile and .353 for the best single number, a difference of .145.
-- H1 to H3 are therefore expected to hold. The wide ranges (H4) had not been run, not even in tests; H4 is the real test in Study A.
+- H1 is close to circular. With ρ = 0 and share 2/4, adaptation is nearly the same contrast as S, on the probability scale (r = .84 within the same run). It checks that the model behaves, no more.
+- The sign of I is mostly set by the payoffs. In all nine unfavorable contexts acting works on at most 37.5% of the occasions with the event. With learning removed (e = z = w = 0), the coefficient of I is still positive in all nine and −.36 at ρ = 0, share 3/4. Learning is needed only for the negative sign at ρ = 0, share 2/4 (.02 without it, −.20 with it). H2 therefore says that interference is not harmful in itself, whatever the learning; it does not say that learning causes this.
+- H1 to H3 are therefore expected to hold. With the wide ranges (H4) this code had not been run, not even in tests. The same ranges were seen once with the earlier model and other outcomes (200 configurations), so H4 is blind for this model but not a surprise test of the ranges.
 - Study B, 200 data sets per model (seeds from 800,000): recovery from 99% to 100%; false credit at most 1 in 200; no overflow. H5 and H6 are expected to hold.
 
-**Limits fixed in advance.** Each process is reduced to one role, and overlap between processes is ignored. Behavior alone does not tell which process lowered interference. Acting that persists for the sake of a value when it does not work counts here as error; a theory that prizes such persistence would need another outcome. When acting usually fails, never acting is a good strategy, and part of the change of sign comes from that. The size of the effects depends on the ranges chosen. The regression is linear.
+**Limits fixed in advance.** Study B tests simplified measures: a constant I and a learning step e, with one shared history and no escape or commitment. It does not show that I and S as measured in Study A can be recovered from choices. Each process is reduced to one role, and overlap between processes is ignored. Behavior alone does not tell which process lowered interference. Acting that persists for the sake of a value when it does not work counts here as error; a theory that prizes such persistence would need another outcome. The size of the effects depends on the ranges chosen. The regression is linear.
 
 **Relation to earlier work.** The six processes follow Hayes, Luoma, Bond, Masuda and Lillis (2006, doi:10.1016/j.brat.2005.06.006). That flexibility depends on context is an old idea (Kashdan & Rottenberg, 2010, doi:10.1016/j.cpr.2010.03.001); it is not claimed as new here. No claim is made that this is the first formal model of the six processes.
 
