@@ -6,9 +6,9 @@ PLAN = {
  4: [('rede_120x200', 'estudo4.py rede 120 200', 10000, 100), ('regra_60x200', 'estudo4.py regra 60 200', 10000, 200), ('rede_30x200', 'estudo4.py rede 30 200', 1000, 250),
      ('regra_30x200', 'estudo4.py regra 30 200', 1000, 250), ('rede_60x100', 'estudo4.py rede 60 100', 1000, 250), ('regra_60x100', 'estudo4.py regra 60 100', 1000, 250), ('rede_60x200', 'estudo4.py rede 60 200', 1000, 200)],
  5: [('60x200', 'estudo5.py perfil 60 200', 10000, 1000), ('1x200', 'estudo5.py perfil 1 200', 1000, 1000)] + [(f'flex{v}', f'flex.py {v}', 20000, 20000) for v in range(2)],
- 6: [('60x200', 'estudo.py 60 200', 10000, 250), ('100x100', 'estudo.py 100 100', 10000, 250), ('60x50', 'estudo.py 60 50', 10000, 1000), ('1x200', 'estudo.py 1 200', 10000, 2000)],
+ 6: [('120x200', 'estudo.py 120 200', 10000, 250), ('60x200', 'estudo.py 60 200', 10000, 250), ('100x100', 'estudo.py 100 100', 10000, 250), ('60x50', 'estudo.py 60 50', 10000, 1000), ('1x200', 'estudo.py 1 200', 10000, 2000)],
 }
-PRIMARY = {3: ('1x200',), 4: ('rede_120x200', 'regra_60x200'), 5: ('60x200',), 6: ('60x200',)}  # designs that decide the hypotheses
+PRIMARY = {3: ('1x200',), 4: ('rede_120x200', 'regra_60x200'), 5: ('60x200',), 6: ('120x200',)}  # designs that decide the hypotheses
 DIR = {3: 'registered', 4: 'v2', 5: 'v2', 6: 'v2'}  # the version that runs; 'registered' of 4, 5 and 6 was replaced before any confirmatory run
 MODELS = {3: 10, 5: 8, 6: 9}  # rows per replication; article 4: 8 (rede) or 10 (regra)
 SEED = {'confirmatory': 1_000_000, 'test': 900_000, 'pilot': 800_000}

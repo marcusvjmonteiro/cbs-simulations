@@ -1,0 +1,45 @@
+Article 6 | pilot | Python 3.13.18 numpy 2.5.3 scipy 1.18.1 | Linux-7.0.0-1020-azure-x86_64-with-glibc2.39
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+===== 60x200 =====
+1800 rows, none missing, none repeated. PRIMARY DESIGN: the H lines below are the registered decision.
+sem inespecifico, diminui M0 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M1 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M2 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M3 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M4 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M6 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M5 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M8 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M6 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M2 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M7 n=50 acerto 0.9400 [0.8378, 0.9794] | erro mais comum M2 0.0600 ate 0.1622 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, diminui M8 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M7 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M0 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M1 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M2 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M3 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M0 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M4 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M0 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M5 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M8 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M6 n=50 acerto 0.8800 [0.7620, 0.9438] | erro mais comum M2 0.1000 ate 0.2136 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M7 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M2 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+sem inespecifico, aumenta M8 n=50 acerto 0.9000 [0.7864, 0.9565] | erro mais comum M5 0.0600 ate 0.1622 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M0 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M1 0.0200 ate 0.1050 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M1 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M2 n=50 acerto 0.9400 [0.8378, 0.9794] | erro mais comum M5 0.0400 ate 0.1346 | perspectiva falsa 0.0600 ate 0.1622 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M3 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M0 0.0200 ate 0.1050 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M4 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M0 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M5 n=50 acerto 0.9600 [0.8654, 0.9890] | erro mais comum M2 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M6 n=50 acerto 0.9400 [0.8378, 0.9794] | erro mais comum M8 0.0400 ate 0.1346 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M7 n=50 acerto 0.7600 [0.6259, 0.8570] | erro mais comum M2 0.2200 ate 0.3524 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, diminui M8 n=50 acerto 0.8600 [0.7381, 0.9305] | erro mais comum M6 0.0600 ate 0.1622 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M0 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M1 n=50 acerto 0.9800 [0.8950, 0.9965] | erro mais comum M0 0.0200 ate 0.1050 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M2 n=50 acerto 1.0000 [0.9287, 1.0000] | erro mais comum M8 0.0000 ate 0.0713 | perspectiva falsa 0.0000 ate 0.0713 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M3 n=50 acerto 0.9200 [0.8116, 0.9685] | erro mais comum M0 0.0600 ate 0.1622 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M4 n=50 acerto 0.7800 [0.6476, 0.8725] | erro mais comum M0 0.1800 ate 0.3080 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M5 n=50 acerto 0.8000 [0.6696, 0.8876] | erro mais comum M2 0.1800 ate 0.3080 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M6 n=50 acerto 0.9400 [0.8378, 0.9794] | erro mais comum M2 0.0600 ate 0.1622 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M7 n=50 acerto 0.8800 [0.7620, 0.9438] | erro mais comum M2 0.1200 ate 0.2380 | convergencia 1.0000 | sem valor finito 0.0000
+com inespecifico, aumenta M8 n=50 acerto 0.8400 [0.7149, 0.9166] | erro mais comum M5 0.1000 ate 0.2136 | convergencia 1.0000 | sem valor finito 0.0000
+H1 NAO cumprida
+H2 NAO cumprida
+H3 NAO cumprida
+
