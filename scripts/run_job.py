@@ -1,10 +1,10 @@
 """Runs one job of the plan with the registered code, untouched. usage: python scripts/run_job.py ARTICLE STUDY START N OUTDIR
 Refuses to run if any registered file differs from the archive on OSF."""
 import os, pathlib, shutil, subprocess, sys
-from plan import PLAN
+from plan import DIR, PLAN
 from check import check
 a, study, start, n, out = int(sys.argv[1]), sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), pathlib.Path(sys.argv[5]).resolve()
-src = pathlib.Path(__file__).resolve().parents[1]/f'article{a}'/'registered'
+src = pathlib.Path(__file__).resolve().parents[1]/f'article{a}'/DIR[a]
 check(src); out.mkdir(parents=True, exist_ok=True); w = out/f'work_{study}_{start}'; shutil.rmtree(w, ignore_errors=True); w.mkdir()
 for f in src.iterdir():
     if f.is_file(): shutil.copy(f, w)

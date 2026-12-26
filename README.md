@@ -5,10 +5,11 @@ Code and results of four registered simulation studies. Simulated data only; no 
 | Folder | Question | Registration | Status |
 |---|---|---|---|
 | `article3` | Can one person's record tell avoidance that still lowers a risk from avoidance that no longer does? | https://osf.io/yxsb8 | Run on 24 December 2026: H1 and H2 met |
-| `article4` | When is a derived function, or following a rule, an effect of programmed consequences? | https://osf.io/uk9ya | Not run |
-| `article5` | When does opening up to difficult private events help? | https://osf.io/cj9zn | Not run |
-| `article6` | Does perspective act when a consequence arrives or when a person chooses? | https://osf.io/pk6vh | Not run |
+| `article4` | When is a derived function, or following a rule, an effect of programmed consequences? | https://osf.io/uk9ya | Changed before running; see `DEVIATIONS.md` |
+| `article5` | When does opening up to difficult private events help? | https://osf.io/cj9zn | **Stopped**: the design does not test its hypotheses; see `DEVIATIONS.md` |
+| `article6` | Does perspective act when a consequence arrives or when a person chooses? | https://osf.io/pk6vh | Changed before running; see `DEVIATIONS.md` |
 
+- `articleN/v2/`: the version that runs, for Articles 4 to 6.
 - `articleN/registered/`: the files archived on OSF, untouched. Every run checks their SHA-256 sums and stops if one differs.
 - `articleN/REGISTERED_PROTOCOL.md`: the registered text.
 - `DEVIATIONS.md`: everything done outside the registrations, and problems found after them.

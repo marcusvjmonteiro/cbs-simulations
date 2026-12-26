@@ -1,25 +1,29 @@
 name: Run a registered study
-# Starts only by hand (Actions tab > Run workflow). Nothing runs on push.
+# Starts by hand (Actions tab) or when runs/request.txt changes. The file holds one line: ARTICLE MODE, e.g. "4 pilot".
 on:
+  push: {branches: [main], paths: [runs/request.txt]}
   workflow_dispatch:
     inputs:
       article: {description: 'Article', type: choice, options: ['4', '5', '6', '3'], required: true}
-      mode: {description: 'test = a few data sets with test seeds; confirmatory = the registered study', type: choice, options: [test, confirmatory], default: test}
+      mode: {description: 'test = a few data sets; pilot = 200 per model; confirmatory = the registered study', type: choice, options: [test, pilot, confirmatory], default: test}
       confirm: {description: 'For confirmatory, type RUN', type: string, default: ''}
 permissions: {contents: read}
 env: {OPENBLAS_NUM_THREADS: '1', OMP_NUM_THREADS: '1'}   # one process per core is already used
-concurrency: {group: 'study-${{ inputs.article }}', cancel-in-progress: false}
 jobs:
   plan:
     runs-on: ubuntu-24.04
-    outputs: {matrix: '${{ steps.p.outputs.matrix }}'}
+    outputs: {matrix: '${{ steps.p.outputs.matrix }}', article: '${{ steps.p.outputs.article }}', mode: '${{ steps.p.outputs.mode }}'}
     steps:
       - uses: actions/checkout@v7
       - name: Require the word RUN
-        if: inputs.mode == 'confirmatory' && inputs.confirm != 'RUN'
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'confirmatory' && inputs.confirm != 'RUN'
         run: echo "Type RUN in the confirm field" && exit 1
       - id: p
-        run: echo "matrix=$(python3 scripts/plan.py ${{ inputs.article }} ${{ inputs.mode }})" >> "$GITHUB_OUTPUT"
+        run: |
+          if [ "${{ github.event_name }}" = push ]; then read A M < runs/request.txt; else A=${{ inputs.article }}; M=${{ inputs.mode }}; fi
+          case "$A" in 3|4|5|6) ;; *) exit 1;; esac
+          case "$M" in test|pilot|confirmatory) ;; *) exit 1;; esac
+          { echo "article=$A"; echo "mode=$M"; echo "matrix=$(python3 scripts/plan.py $A $M)"; } >> "$GITHUB_OUTPUT"
   run:
     needs: plan
     runs-on: ubuntu-24.04
@@ -31,11 +35,11 @@ jobs:
         with: {python-version: '3.13'}
       - run: pip install -r requirements.txt
       - run: grep -m1 'model name' /proc/cpuinfo; nproc; gcc --version | head -1
-      - run: python scripts/run_job.py ${{ inputs.article }} ${{ matrix.study }} ${{ matrix.start }} ${{ matrix.n }} out
+      - run: python scripts/run_job.py ${{ needs.plan.outputs.article }} ${{ matrix.study }} ${{ matrix.start }} ${{ matrix.n }} out
       - uses: actions/upload-artifact@v7
         with: {name: 'part-${{ matrix.study }}-${{ matrix.start }}', path: out, retention-days: 30}
   decide:
-    needs: run
+    needs: [plan, run]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
@@ -44,7 +48,7 @@ jobs:
       - run: pip install -r requirements.txt
       - uses: actions/download-artifact@v8
         with: {pattern: 'part-*', path: parts}
-      - run: python scripts/decide.py ${{ inputs.article }} ${{ inputs.mode }} parts result
+      - run: python scripts/decide.py ${{ needs.plan.outputs.article }} ${{ needs.plan.outputs.mode }} parts result
       - run: cat result/DECISION.txt >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v7
-        with: {name: 'result-article${{ inputs.article }}-${{ inputs.mode }}', path: result, retention-days: 90}
+        with: {name: 'result-article${{ needs.plan.outputs.article }}-${{ needs.plan.outputs.mode }}', path: result, retention-days: 90}
