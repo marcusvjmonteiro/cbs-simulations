@@ -2,7 +2,7 @@
 import sys,numpy as np
 z=1.959963984540054
 def wil(k,n): p=k/n;d=1+z*z/n;c=(p+z*z/2/n)/d;h=z*np.sqrt(p*(1-p)/n+z*z/4/n/n)/d;return p,c-h,c+h
-r=np.loadtxt(sys.argv[1],delimiter=',');assert r.shape[1]==18;ch=r[:,2:10].argmin(1);h5=h6=True;nm=['nada','I','S','I+S','sofrimento','I+sofrimento','S+sofrimento','I+S+sofrimento']
+r=np.loadtxt(sys.argv[1],delimiter=',');assert r.shape[1]==18;ch=np.where(np.isfinite(r[:,2:10]),r[:,2:10],1e15).argmin(1);h5=h6=True;nm=['nada','I','S','I+S','sofrimento','I+sofrimento','S+sofrimento','I+S+sofrimento']
 for m in range(8):
     q=r[:,0]==m;a=ch[q];n=len(a);p,l,u=wil((a==m).sum(),n);h5&=l>=.8;t=f'{nm[m]:16s} n={n} acerto {p:.4f} [{l:.4f}, {u:.4f}]'
     for bit,x in ((1,'I'),(2,'S')):

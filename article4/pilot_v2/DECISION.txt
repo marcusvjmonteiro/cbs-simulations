@@ -1,0 +1,48 @@
+Article 4 | pilot | Python 3.13.18 numpy 2.5.3 scipy 1.18.1 | Linux-7.0.0-1020-azure-x86_64-with-glibc2.39
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+===== rede_120x200 =====
+1600 rows, none missing, none repeated. PRIMARY DESIGN: the H lines below are the registered decision.
+sem tendencia N0 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [100   0   0   0   0   0   0   0]
+sem tendencia N1 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0 100   0   0   0   0   0   0]
+sem tendencia N2 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0 100   0   0   0   0   0]
+sem tendencia N3 n=100 acerto 0.9800 [0.9300, 0.9945] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0 98  0  0  0  2]
+sem tendencia N4 n=100 acerto 0.9700 [0.9155, 0.9897] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  0 97  0  3  0]
+sem tendencia N5 n=100 acerto 0.9600 [0.9016, 0.9843] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  3  1 96  0  0]
+sem tendencia N6 n=100 acerto 0.9900 [0.9455, 0.9982] | credito falso 0.0100 ate 0.0545 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  0  1  0 99  0]
+sem tendencia N7 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0 100]
+com tendencia N0 n=100 acerto 0.9900 [0.9455, 0.9982] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [99  1  0  0  0  0  0  0]
+com tendencia N1 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0 100   0   0   0   0   0   0]
+com tendencia N2 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0 100   0   0   0   0   0]
+com tendencia N3 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0 100   0   0   0   0]
+com tendencia N4 n=100 acerto 0.9900 [0.9455, 0.9982] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  0 99  0  1  0]
+com tendencia N5 n=100 acerto 0.9400 [0.8752, 0.9722] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  1  4 94  0  1]
+com tendencia N6 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0 100   0]
+com tendencia N7 n=100 acerto 0.9900 [0.9455, 0.9982] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  1  0  0  0 99]
+H1 cumprida | H2 NAO cumprida
+
+
+===== regra_60x200 =====
+2000 rows, none missing, none repeated. PRIMARY DESIGN: the H lines below are the registered decision.
+sem tendencia L0 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [100   0   0   0   0   0   0   0   0   0]
+sem tendencia L1 n=100 acerto 0.9700 [0.9155, 0.9897] | credito falso 0.0100 ate 0.0545 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0 97  0  0  1  0  0  0  2  0]
+sem tendencia L2 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0 100   0   0   0   0   0   0   0]
+sem tendencia L3 n=100 acerto 1.0000 [0.9630, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0 100   0   0   0   0   0   0]
+sem tendencia L4 n=100 acerto 1.0000 [0.9630, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0 100   0   0   0   0   0]
+sem tendencia L5 n=100 acerto 0.9900 [0.9455, 0.9982] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  0  0 99  0  1  0  0]
+sem tendencia L6 n=100 acerto 1.0000 [0.9630, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0 100   0   0   0]
+sem tendencia L7 n=100 acerto 1.0000 [0.9630, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0 100   0   0]
+sem tendencia L8 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0   0 100   0]
+sem tendencia L9 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0   0   0 100]
+com tendencia L0 n=100 acerto 0.9900 [0.9455, 0.9982] | credito falso 0.0100 ate 0.0545 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [99  0  0  0  0  0  1  0  0  0]
+com tendencia L1 n=100 acerto 0.9900 [0.9455, 0.9982] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0 99  1  0  0  0  0  0  0  0]
+com tendencia L2 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0 100   0   0   0   0   0   0   0]
+com tendencia L3 n=100 acerto 0.9900 [0.9455, 0.9982] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0 99  0  1  0  0  0  0]
+com tendencia L4 n=100 acerto 1.0000 [0.9630, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0 100   0   0   0   0   0]
+com tendencia L5 n=100 acerto 0.9800 [0.9300, 0.9945] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [ 0  0  0  0  0 98  0  2  0  0]
+com tendencia L6 n=100 acerto 1.0000 [0.9630, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0 100   0   0   0]
+com tendencia L7 n=100 acerto 1.0000 [0.9630, 1.0000] | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0 100   0   0]
+com tendencia L8 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0   0 100   0]
+com tendencia L9 n=100 acerto 1.0000 [0.9630, 1.0000] | credito falso 0.0000 ate 0.0370 | convergencia 1.0000 | sem valor finito 0.0000 | escolhas [  0   0   0   0   0   0   0   0   0 100]
+H1 cumprida | H2 NAO cumprida
+
