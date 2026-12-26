@@ -6,9 +6,9 @@ from check import check
 a, mode, ind, out = int(sys.argv[1]), sys.argv[2], pathlib.Path(sys.argv[3]), pathlib.Path(sys.argv[4]); out.mkdir(parents=True, exist_ok=True); root = pathlib.Path(__file__).resolve().parents[1]
 check(root/f'article{a}'/DIR[a]); S = SEED[mode]; rep = [f'Article {a} | {mode} | Python {platform.python_version()} numpy {numpy.__version__} scipy {scipy.__version__} | {platform.platform()}', subprocess.run(['gcc', '--version'], capture_output=True, text=True).stdout.splitlines()[0]]
 for study, *_ in PLAN[a]:
-    if mode == 'pilot' and '60x200' not in study: continue
+    if mode == 'pilot' and '60x200' not in study or mode == 'test' and study == 'flex1': continue
     rep.append(f'\n===== {study} ====='); n = total(a, study, mode)
-    if study.startswith('limite'): rep.append(next(ind.rglob(f'{study}_s{S}.txt')).read_text()); continue
+    if study.startswith('flex'): rep.append(next(ind.rglob(f'{study}_s{S}.txt')).read_text()); continue
     pre = {3: 'res3_', 4: 'res4_', 5: 'res5_', 6: 'res_'}[a]+study+'_s'; L = [l for f in ind.rglob(pre+'*.csv') if re.fullmatch(re.escape(pre)+r'\d+\.csv', f.name) for l in f.read_text().splitlines()]
     k = 3 if a == 3 else 2; key = [tuple(l.split(',')[:k]) for l in L]; seeds = {int(x[-1]) for x in key}; exp = n*rows(a, study)
     if len(key) != exp or len(set(key)) != exp or seeds != set(range(S, S+n)): sys.exit(f'STOP {study}: {len(key)} rows, {len(set(key))} unique, {exp} expected')

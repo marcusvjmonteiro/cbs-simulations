@@ -9,10 +9,10 @@ check(src); out.mkdir(parents=True, exist_ok=True); w = out/f'work_{study}_{star
 for f in src.iterdir():
     if f.is_file(): shutil.copy(f, w)
 cc = lambda c, so, *fl: subprocess.run(['gcc', '-O3', *fl, '-shared', '-fPIC', c, '-o', so, '-lm'], cwd=w, check=True)
-{3: lambda: cc('l3.c', 'l3.so'), 4: lambda: cc('l4.c', 'l4.so', '-ffast-math'), 5: lambda: (cc('perfil.c', 'perfil.so', '-ffast-math'), cc('limite.c', 'limite.so', '-ffast-math')), 6: lambda: cc('ll.c', 'll.so')}[a]()
+{3: lambda: cc('l3.c', 'l3.so'), 4: lambda: cc('l4.c', 'l4.so', '-ffast-math'), 5: lambda: (cc('perfil.c', 'perfil.so'), cc('flex.c', 'flex.so')), 6: lambda: cc('ll.c', 'll.so')}[a]()
 cmd = next(p[1] for p in PLAN[a] if p[0] == study).split(); cores = str(os.cpu_count())
-if study.startswith('limite'):
-    r = subprocess.run([sys.executable, 'limite.py', str(n), str(start), cmd[1]], cwd=w, check=True, capture_output=True, text=True); (out/f'{study}_s{start}.txt').write_text(r.stdout)
+if study.startswith('flex'):
+    r = subprocess.run([sys.executable, 'flex.py', str(n), str(start), cmd[1]], cwd=w, check=True, capture_output=True, text=True); (out/f'{study}_s{start}.txt').write_text(r.stdout)
 else:
     subprocess.run([sys.executable, *cmd, str(n), str(start), cores], cwd=w, check=True)
     for f in w.glob('res*.csv'): shutil.move(f, out/f.name)
