@@ -25,6 +25,7 @@ Changed before any confirmatory run, after the same audit.
 1. **A cue that only pushes the response was read as perspective** in 75% of 40 test data sets. Version 2 gives every fitted model a direct effect of the cue on the response and puts one in half of the data sets. A new hypothesis limits false perspective.
 2. The first submission failed on the OSF side while archiving and was undone by OSF; the same draft was submitted again without changes.
 3. **A cue that weakens every learned weight alike was read as perspective** in 23 of 24 data sets (second audit, 26 December 2026). Every fitted model now also has general effects of the cue at the consequence and at the choice.
+4. **Primary design raised from 60 to 120 people** after a pilot recovered M4 in 78% and M5 in 80% with 60. The limits were not changed.
 
 ## All
 `robustness/second_implementation.py` rewrites the models of Articles 4 to 6 in plain Python from the registered equations; the largest difference from the registered code was 1e-9 in the log-likelihood. For Article 3 the second implementation is in `robustness/stress3.py`.
